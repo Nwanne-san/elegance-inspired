@@ -15,15 +15,20 @@ export interface PortfolioItem {
   date?: string;
 }
 
-// Combined portfolio items array with updated images
+// NOTE: Items below with `image: "/placeholder.svg..."` are awaiting real assets.
+// Replace both `image` and `images[]` once photography is delivered. Copy on those
+// entries is a working brief — confirm specifics with the project lead before publishing.
+
 export const portfolioItems: PortfolioItem[] = [
-  // Items from portfolioItems array with actual images
+  // ---------------------------------------------------------------------------
+  // LIVE PROJECTS (real images)
+  // ---------------------------------------------------------------------------
   {
     id: "enived-air-logistics",
     title: "Social Media Graphics",
     client: "ENIVED AIR & LOGISTICS LTD",
     industry: "AIR & LOGISTICS",
-    category: "social-media-designs", // Updated to match the category in portfolioData
+    category: "social-media-designs",
     challenge:
       "ENIVED AIR & LOGISTICS LTD. needed graphics designs for social media to effectively represent their brand's objectives.",
     solution:
@@ -48,7 +53,7 @@ export const portfolioItems: PortfolioItem[] = [
     title: "Product Rebranding",
     client: "AYENCY FOODS & BEVERAGES",
     industry: "FOODS & BEVERAGES",
-    category: "product-branding", // Updated to match the category in portfolioData
+    category: "product-branding",
     challenge:
       "AYENCY FOODS & BEVERAGES needed a rebranding designs for their products to effectively represent their brand's objectives.",
     solution:
@@ -88,7 +93,7 @@ export const portfolioItems: PortfolioItem[] = [
     title: "Event Branding",
     client: "NECCI CONSULTANTS LIMITED",
     industry: "PR CONSULTING",
-    category: "event-branding", // Updated to match the category in portfolioData
+    category: "event-branding",
     challenge:
       'Necci Consultants Limited needed an event branding to effectively represent the 24th edition themed "Women in Technology"',
     solution:
@@ -162,8 +167,6 @@ export const portfolioItems: PortfolioItem[] = [
     description:
       "Elegant corporate gift packages for Pumpkin Properties, designed to impress clients and reflect the premium nature of their real estate offerings.",
   },
-
-  // Items from portfolioData that don't have duplicates in portfolioItems
   {
     id: "alphabets-brand-identity",
     title: "Alphabets Brand Identity",
@@ -179,15 +182,481 @@ export const portfolioItems: PortfolioItem[] = [
       "We developed a complete brand identity system including a playful yet professional logo, a vibrant color palette, custom typography, and comprehensive brand guidelines for consistent application.",
     outcome:
       "The new brand identity has been successfully implemented across all touchpoints, resulting in increased brand recognition and positive feedback from stakeholders.",
-    image: "/alphabets.jpg", // Updated with actual image
+    image: "/alphabets.jpg",
     images: [
-      "/alphabet/1 (1).jpg", // Updated with actual image
-      "/alphabet/2 (2).jpg", // Updated with actual image
-      "/alphabet/7.jpg", // Updated with actual image
-      "/alphabet/8.jpg", // Updated with actual image
+      "/alphabet/1 (1).jpg",
+      "/alphabet/2 (2).jpg",
+      "/alphabet/7.jpg",
+      "/alphabet/8.jpg",
     ],
     tags: ["Brand Identity", "Logo Design", "Brand Guidelines"],
   },
+
+  // ---------------------------------------------------------------------------
+  // NEW PROJECTS — awaiting real imagery. Copy is a working brief.
+  // ---------------------------------------------------------------------------
+
+  // ===== Merged multi-deliverable clients =====
+  {
+    id: "performx",
+    title: "PerformX — Brand, Event & Motion",
+    client: "PERFORMX",
+    industry: "FITNESS & LIFESTYLE EVENTS",
+    category: "event-branding",
+    date: "2025",
+    challenge:
+      "PerformX came to us for a full-stack brand launch: a distinct visual identity, a city-wide outdoor presence, a fully dressed event venue, and the motion content to drive anticipation online before and during the show.",
+    solution:
+      "Elegance Inspired built the brand from the ground up — logo system, type, colour language and usage guidelines — then extended it across a billboard campaign, venue signage and wayfinding, stage and backdrop design, event collateral (lanyards, passes, programmes, t-shirts), and a slate of motion reels and animated communications for digital rollout.",
+    outcome:
+      "An integrated brand and event experience that felt consistent from the first billboard a guest spotted on the road to the final stage reveal — and generated strong on-platform engagement from the motion assets through the campaign window.",
+    image: "/performx/stage-blue.webp",
+    images: [
+      "/performx/stationery-set.webp",
+      "/performx/billboard.webp",
+      "/performx/stage-summit.webp",
+      "/performx/stage-blue.webp",
+      "/performx/stage-orange.webp",
+      "/performx/wayfinding.webp",
+      "/performx/rollup-banner.webp",
+      "/performx/file-cover-envelope.webp",
+      "/performx/t-shirt.webp",
+      "/performx/wristbands.webp",
+    ],
+    tags: [
+      "Brand Identity",
+      "Event Branding",
+      "Billboard Campaign",
+      "Event Venue",
+      "Event Materials",
+      "Motion",
+    ],
+    description:
+      "End-to-end brand, event and motion work for PerformX — covering identity design, billboards, venue dressing, event collateral and animated digital communications.",
+  },
+  {
+    id: "agora",
+    title: "Agora 2.0 — Rebrand, Events, Gifts & Motion",
+    client: "AGORA",
+    industry: "COMMUNITY & EVENTS",
+    category: "brand-identity",
+    date: "2025",
+    challenge:
+      "Agora was ready to evolve. The platform needed a mature second-generation identity (Agora 2.0), a clear visual language for its event digital communications, bespoke corporate gifting, and motion animations that could carry the refreshed brand across social and in-event screens.",
+    solution:
+      "We delivered the Agora 2.0 brand refresh — refined wordmark, expanded colour system and a new typographic voice — and rolled it out through event digital communications (invites, countdowns, agenda cards, speaker reveals), a curated gift suite, and a library of motion animations designed to loop cleanly on both social feeds and venue displays.",
+    outcome:
+      "A cohesive, more grown-up Agora that reads clearly across every surface — from a looping stage animation to a boxed welcome gift — while keeping the energy of the original brand intact.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: [
+      "Brand Refresh",
+      "Event Digital Communications",
+      "Corporate Gifts",
+      "Motion Animation",
+    ],
+    description:
+      "Agora 2.0 brand evolution plus event digital communications, corporate gifting and motion animation — a single refreshed visual language across every touchpoint.",
+  },
+  {
+    id: "nexim",
+    title: "NEXIM — Merchandise, Event Materials & Web App",
+    client: "NEXIM BANK",
+    industry: "BANKING & TRADE FINANCE",
+    category: "web-app-development",
+    date: "2025",
+    challenge:
+      "The Nigerian Export-Import Bank (NEXIM) needed three streams of work delivered in step: a corporate merchandise suite for staff and partners, a full set of event materials for stakeholder engagements, and a web application to streamline one of its internal service workflows.",
+    solution:
+      "On the brand side we produced premium corporate merchandise and a full event-materials kit — backdrops, programmes, lanyards, pull-ups and branded gifts. On the technology side we designed and built a responsive web application with a clean admin experience, built on a modern stack and hosted on infrastructure Elegance Inspired maintains.",
+    outcome:
+      "NEXIM now has a consistent physical brand presence across its people and events alongside a working digital tool — all delivered under one engagement.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: [
+      "Corporate Merchandise",
+      "Event Materials",
+      "Web App",
+      "Banking",
+      "Public Sector",
+    ],
+    description:
+      "A combined engagement for NEXIM covering corporate merchandise, event materials and a bespoke web application — brand and technology delivered side by side.",
+  },
+  {
+    id: "multi-brand-social-media",
+    title: "Social Media Designs — Multi-Brand Showcase",
+    client: "AGORA · PERFORMX · BUSINESS HUB · NECCI PR · SOKEY",
+    industry: "MULTI-INDUSTRY",
+    category: "social-media-designs",
+    date: "2025",
+    challenge:
+      "Five brands, five audiences, five very different tones of voice — all needing a consistent cadence of scroll-stopping social content without losing what makes each brand distinct.",
+    solution:
+      "We built a dedicated visual system per brand (Agora, PerformX, Business Hub, Necci PR and Sokey) and produced weekly social media designs against each — static posts, carousels, quote cards, event announcements and campaign reveals — coordinated through a shared content calendar.",
+    outcome:
+      "Each brand kept its own personality on-feed while benefiting from a studio workflow that could flex across industries — from community events to PR to lifestyle.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: [
+      "Social Media Design",
+      "Multi-Brand",
+      "Content Design",
+      "Campaign Design",
+    ],
+    description:
+      "A rolling social media design programme across five brands — Agora, PerformX, Business Hub, Necci PR and Sokey — each with its own visual system under one studio workflow.",
+  },
+
+  // ===== Event branding =====
+  {
+    id: "necci-pr-2025",
+    title: "Necci PR 2025 — Event Branding",
+    client: "NECCI PR",
+    industry: "PR CONSULTING",
+    category: "event-branding",
+    date: "2025",
+    challenge:
+      "Following the success of earlier editions, Necci PR returned to us for the 2025 flagship event. The brief: build on the equity of past years while giving the new edition its own clear visual identity.",
+    solution:
+      "We developed a fresh event look — key visual, colour accent and typographic treatment — and extended it across invitations, programmes, stage backdrop, step-and-repeat, delegate packs, speaker lower-thirds and social media assets.",
+    outcome:
+      "A premium, polished delegate experience that read as distinctly 2025 while still feeling of a piece with the Necci PR lineage.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Event Branding", "PR", "Collateral Design"],
+    description:
+      "Full event branding for the 2025 edition of the Necci PR flagship — key visual through to stage, collateral and social.",
+  },
+  {
+    id: "mofi-event-materials",
+    title: "Mofi — Event Materials",
+    client: "MOFI",
+    industry: "PUBLIC SECTOR",
+    category: "event-branding",
+    date: "2025",
+    challenge:
+      "Mofi needed a complete set of event materials for a major stakeholder engagement — delivered on a tight production window without compromising on finish.",
+    solution:
+      "We produced the full collateral kit: backdrops, pull-up banners, programmes, name badges, lanyards, writing materials and branded gifts — colour-matched against Mofi's identity and finished to a corporate standard.",
+    outcome:
+      "The event opened on schedule with every touchpoint on-brand, from the entrance signage down to the pen in each delegate's folder.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Event Materials", "Public Sector", "Print Production"],
+    description:
+      "Full event materials kit for Mofi — from backdrop to delegate pack, produced end-to-end under a tight timeline.",
+  },
+
+  // ===== Brand identity =====
+  {
+    id: "aald-brand-identity",
+    title: "AALD Company — Brand Identity",
+    client: "AALD COMPANY",
+    industry: "PROFESSIONAL SERVICES",
+    category: "brand-identity",
+    date: "2025",
+    challenge:
+      "AALD Company wanted a brand identity that would signal credibility and clarity to its professional audience from the first interaction.",
+    solution:
+      "We developed a full identity system — logo marque, colour palette, typographic stack and supporting iconography — and packaged it into brand guidelines so every future touchpoint lands consistently.",
+    outcome:
+      "A clean, confident identity that gives AALD a platform to grow into — ready for rollout across stationery, digital and environmental applications.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Brand Identity", "Logo Design", "Guidelines"],
+    description:
+      "A full brand identity system for AALD Company — logo, palette, typography and guidelines, delivered ready to roll out.",
+  },
+  {
+    id: "moo-productions-brand-identity",
+    title: "Moo Productions — Brand Identity",
+    client: "MOO PRODUCTIONS",
+    industry: "MEDIA & PRODUCTION",
+    category: "brand-identity",
+    date: "2025",
+    challenge:
+      "Moo Productions needed an identity with enough creative edge to sit comfortably in the production industry while still being flexible enough to scale across film titles, social, and merchandise.",
+    solution:
+      "We crafted a bold wordmark-led identity backed by a secondary mark for small-scale use, a cinematic colour palette and a typographic system designed to work both on screen and in print.",
+    outcome:
+      "Moo Productions walked away with a brand that holds its own on a title card, a business card and a hoodie — all without compromise.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Brand Identity", "Media", "Logo System"],
+    description:
+      "A production-industry brand identity for Moo Productions — built to flex from title cards to merchandise without losing character.",
+  },
+  {
+    id: "travel-craft-brand-identity",
+    title: "Travel Craft — Brand Identity",
+    client: "TRAVEL CRAFT",
+    industry: "TRAVEL & TOURISM",
+    category: "brand-identity",
+    date: "2025",
+    challenge:
+      "Travel Craft needed a brand that captured the craft of considered travel — not a generic tourism look, but something that felt bespoke and trustworthy to a discerning client.",
+    solution:
+      "We built an identity around an elegant wordmark, a travel-inspired colour story and a system of destination-led visual motifs, with applications across itinerary documents, social templates and digital touchpoints.",
+    outcome:
+      "A brand that signals premium, personal travel — the kind of identity clients want to see on a proposal before a trip even starts.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Brand Identity", "Travel", "Logo Design"],
+    description:
+      "A considered brand identity for Travel Craft — built to feel bespoke across itineraries, social and client proposals.",
+  },
+  {
+    id: "naco-group-brand-identity",
+    title: "Naco Group — Brand Identity",
+    client: "NACO GROUP",
+    industry: "CONGLOMERATE",
+    category: "brand-identity",
+    date: "2025",
+    challenge:
+      "As a group with multiple business arms, Naco needed a parent identity strong enough to anchor every subsidiary while giving each one room to flex its own character.",
+    solution:
+      "We designed a group identity with a disciplined master logo, a colour framework that can stretch across sectors, and a modular sub-brand system — complete with guidelines for how new subsidiaries should enter the family.",
+    outcome:
+      "Naco Group now has a clear visual hierarchy from parent brand to subsidiary — easier to recognise, easier to extend.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Brand Identity", "Brand Architecture", "Group Branding"],
+    description:
+      "A parent-and-subsidiary identity system for Naco Group — a disciplined visual hierarchy that scales as the group grows.",
+  },
+  {
+    id: "sprout-branding",
+    title: "Sprout — Branding",
+    client: "SPROUT",
+    industry: "LIFESTYLE",
+    category: "brand-identity",
+    date: "2025",
+    challenge:
+      "Sprout wanted a brand that felt fresh, approachable and had room to grow — literally and figuratively.",
+    solution:
+      "We delivered a friendly identity system led by an organic wordmark, a soft but confident colour palette, and a suite of brand assets ready for packaging, print and digital use.",
+    outcome:
+      "A warm, memorable brand that signals growth at first glance — and a toolkit flexible enough to go wherever Sprout goes next.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Brand Identity", "Logo Design", "Lifestyle"],
+    description:
+      "A fresh, growth-ready brand identity for Sprout — friendly, confident and built to extend across packaging and digital.",
+  },
+  {
+    id: "medipool-brand-identity",
+    title: "Medipool — Brand Identity",
+    client: "MEDIPOOL",
+    industry: "HEALTHCARE",
+    category: "brand-identity",
+    date: "2025",
+    challenge:
+      "Medipool needed a healthcare brand that read as professional and trustworthy without feeling clinical or cold.",
+    solution:
+      "We developed a calm, modern identity — rounded wordmark, a reassuring palette anchored in blues and neutrals, and a photography and iconography direction designed for a human-first healthcare experience.",
+    outcome:
+      "A brand that feels safe, modern and approachable — an identity patients and partners both respond to.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Brand Identity", "Healthcare", "Logo Design"],
+    description:
+      "A human-first healthcare brand identity for Medipool — calm, modern and designed to earn trust at first glance.",
+  },
+
+  // ===== Office signage =====
+  {
+    id: "jaba-lga-office-signage",
+    title: "Jaba LGA — Office Signage",
+    client: "JABA LOCAL GOVERNMENT AREA",
+    industry: "PUBLIC SECTOR",
+    category: "office-signage",
+    date: "2025",
+    challenge:
+      "Jaba Local Government Area needed a complete signage refresh across its administrative offices — one that would communicate authority, support wayfinding, and stand up to daily public use.",
+    solution:
+      "We designed, fabricated and installed a full signage system — building marker, directional signs, door plates and departmental identifiers — matched to the LGA's identity and specified for durability.",
+    outcome:
+      "A unified, easier-to-navigate office complex with signage that reflects the seriousness of the institution.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Office Signage", "Wayfinding", "Public Sector"],
+    description:
+      "A complete office signage system for Jaba LGA — building, departmental and directional, specified for durable public use.",
+  },
+  {
+    id: "laj-cute-mansion-office-signage",
+    title: "Laj Cute Mansion — Office Signage",
+    client: "LAJ CUTE MANSION",
+    industry: "HOSPITALITY & REAL ESTATE",
+    category: "office-signage",
+    date: "2025",
+    challenge:
+      "Laj Cute Mansion needed signage that matched the premium feel of the property while giving guests and staff clear wayfinding inside and out.",
+    solution:
+      "We produced an external building marker, reception signage, room and facility identifiers, and compliance/safety signs — all finished to premium hospitality standards and consistent with the property's brand.",
+    outcome:
+      "Signage that reinforces the property's positioning the moment a guest arrives — and quietly works hard every day after that.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Office Signage", "Hospitality", "Wayfinding"],
+    description:
+      "Premium-finish signage for Laj Cute Mansion — exterior, reception, rooms and compliance, built for a hospitality standard.",
+  },
+  {
+    id: "tls-contact-office-signage",
+    title: "TLS Contact — Office Signage",
+    client: "TLS CONTACT",
+    industry: "VISA & CONSULAR SERVICES",
+    category: "office-signage",
+    date: "2025",
+    challenge:
+      "TLS Contact's applicant centre needed signage built around flow — visitors should know where to go the moment they walk in, with zero ambiguity.",
+    solution:
+      "We designed and installed a layered signage system: exterior branding, reception identification, numbered counter signs, queue direction and compliance notices — all aligned to TLS's corporate standards.",
+    outcome:
+      "A visibly calmer applicant experience inside the centre, with wayfinding that resolves questions before they're asked.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Office Signage", "Wayfinding", "Corporate"],
+    description:
+      "A flow-first signage system for a TLS Contact applicant centre — exterior branding through to numbered counters and queue direction.",
+  },
+
+  // ===== Product branding / packaging =====
+  {
+    id: "gonzo-skincare-packaging",
+    title: "Gonzo Skincare — Packaging",
+    client: "GONZO SKINCARE",
+    industry: "BEAUTY & SKINCARE",
+    category: "product-branding",
+    date: "2025",
+    challenge:
+      "Gonzo Skincare needed packaging that would earn shelf attention in a crowded category while communicating the honesty of the formulation inside.",
+    solution:
+      "We designed a packaging system across the core range — primary label design, secondary cartons and finishing details — anchored by a confident type-led front panel and a restrained colour story that lets ingredient claims breathe.",
+    outcome:
+      "Shelf-ready packaging that feels premium without overclaiming — and a system flexible enough to welcome new SKUs as the range grows.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Packaging Design", "Product Branding", "Skincare"],
+    description:
+      "A packaging system for the Gonzo Skincare range — shelf-ready, type-led and built to scale as new SKUs land.",
+  },
+
+  // ===== Printing / book design =====
+  {
+    id: "books-by-dr-akin",
+    title: "Books by Dr Akin",
+    client: "DR AKIN",
+    industry: "PUBLISHING",
+    category: "printing",
+    date: "2025",
+    challenge:
+      "Dr Akin needed a book design and print programme that would carry across multiple titles — covers, interior layouts, and the production detail that distinguishes a self-published feel from a professional one.",
+    solution:
+      "We designed cover art, typeset the interiors, built a consistent series look, and managed print production — spine, paper stock, finishing and binding — across the titles.",
+    outcome:
+      "A cohesive series of books that look and feel like they belong together on a shelf — and read as a professional body of work.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Book Design", "Print Production", "Publishing"],
+    description:
+      "A multi-title book design and print programme for Dr Akin — covers, interiors and production, all handled as a coherent series.",
+  },
+  {
+    id: "evolve-book",
+    title: "Evolve — Book Design",
+    client: "EVOLVE",
+    industry: "PUBLISHING",
+    category: "printing",
+    date: "2025",
+    challenge:
+      "Evolve needed a book that felt as considered as the ideas inside it — from cover concept through to the way a reader meets each chapter.",
+    solution:
+      "We developed a cover concept and title treatment, laid out the interior with a clear hierarchy of chapter openers, body type and pull quotes, and oversaw print production through to final finishing.",
+    outcome:
+      "A finished title that readers want to pick up — and that gives the content the visual weight it deserves.",
+    image: "/placeholder.svg?height=600&width=800",
+    images: [
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+      "/placeholder.svg?height=600&width=800",
+    ],
+    tags: ["Book Design", "Editorial Design", "Print Production"],
+    description:
+      "Cover and interior book design for Evolve, through to print production and finishing.",
+  },
+
+  // ---------------------------------------------------------------------------
+  // ARCHIVED — existing items without real imagery. Commented out until assets
+  // are delivered. Do not delete; restore in-place once images land.
+  // ---------------------------------------------------------------------------
+  /*
   {
     id: "tech-company-office-signage",
     title: "Tech Company Office Signage",
@@ -438,6 +907,7 @@ export const portfolioItems: PortfolioItem[] = [
     description:
       "Premium annual report design for Dangote Group featuring infographics, custom photography, and elegant layouts aligned with their corporate identity.",
   },
+  */
 ];
 
 // Utility functions
