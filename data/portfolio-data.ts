@@ -25,7 +25,7 @@ export const portfolioItems: PortfolioItem[] = [
   // ---------------------------------------------------------------------------
   {
     id: "enived-air-logistics",
-    title: "Social Media Graphics",
+    title: "Design Creative",
     client: "ENIVED AIR & LOGISTICS LTD",
     industry: "AIR & LOGISTICS",
     category: "social-media-designs",

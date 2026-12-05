@@ -3,9 +3,7 @@
 /**
  * Homepage teaser for the Technology service.
  *
- * Photo: "a person typing on a laptop on a table" (an online store open on
- * screen) by Shoper on Unsplash (Unsplash License, free for commercial use).
- * https://unsplash.com/photos/a-person-typing-on-a-laptop-on-a-table-slLo94wES2M
+ * Photo: Elegance Inspired team collaborating in the office.
  */
 
 import { motion } from "framer-motion";
@@ -32,10 +30,10 @@ export default function TechnologyHighlight() {
             transition={{ duration: 0.5 }}
           >
             <Image
-              src="/technology-commerce.jpg"
-              alt="A person browsing an online store on a laptop"
-              width={1400}
-              height={933}
+              src="/technology-team.webp"
+              alt="Elegance Inspired team collaborating around a laptop"
+              width={2000}
+              height={1331}
               sizes="(min-width: 1024px) 50vw, 100vw"
               className="h-[300px] w-full rounded-lg object-cover object-center shadow-xl sm:h-[480px]"
             />

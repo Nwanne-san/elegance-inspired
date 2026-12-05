@@ -1,9 +1,7 @@
 "use client";
 
 /**
- * Hero photo: "a person typing on a laptop on a table" by Shoper on Unsplash
- * (Unsplash License, free for commercial use).
- * https://unsplash.com/photos/slLo94wES2M
+ * Hero photo: Elegance Inspired team collaborating in the office.
  */
 
 import { motion } from "framer-motion";
@@ -123,8 +121,8 @@ export default function TechnologyHero() {
 
                 <div className="relative aspect-[16/10] w-full">
                   <Image
-                    src="/technology-ecommerce.jpg"
-                    alt="A website shown on a laptop with an online store open"
+                    src="/technology-team.webp"
+                    alt="Elegance Inspired team collaborating around a laptop"
                     fill
                     sizes="(min-width: 1024px) 40vw, 90vw"
                     className="object-cover"
