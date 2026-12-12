@@ -96,13 +96,13 @@ export default function CreativeTeam() {
       className="overflow-hidden bg-card border-border/50 h-full hover:shadow-lg transition-all duration-300 cursor-pointer group"
       onClick={() => openMember(member)}
     >
-      <div className="relative overflow-hidden">
+      <div className="relative overflow-hidden h-72">
         <Image
           src={member.image || "/placeholder.svg"}
           alt={member.name}
           width={400}
           height={500}
-          className="w-full h-auto object-cover object-top transition-transform duration-500 group-hover:scale-105"
+          className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
           priority={index === 0}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end justify-center p-6">
