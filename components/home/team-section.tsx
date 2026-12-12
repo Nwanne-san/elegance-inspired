@@ -71,19 +71,15 @@ export default function TeamSection() {
 
   const renderTeamCard = (member: (typeof team)[0], index: number) => (
     <Card className="overflow-hidden bg-card border-border/50 h-full hover:shadow-lg transition-all duration-300">
-      <div
-        className="relative overflow-hidden bg-gradient-to-b to-transparent from-secondary group"
-        style={{
-          background: "linear-gradient(to top, #ff6600 80%, to transparent 90%",
-        }}
-      >
-        <Link href="/about#creative-team" className="block">
+      <div className="relative overflow-hidden group h-72">
+        <Link href="/about#creative-team" className="block absolute inset-0">
           <Image
             src={member.image || "/placeholder.svg"}
             alt={member.name}
-            width={400}
-            height={300}
-            className="w-full h-auto object-cover object-center transition-transform duration-500 group-hover:scale-110"
+            fill
+            sizes="(max-width: 768px) 90vw, 25vw"
+            className="object-cover object-top transition-transform duration-500 group-hover:scale-110"
+            priority={index === 0}
           />
         </Link>
         <div className="absolute inset-0 sm:bg-gradient-to-t from-black/90 to-transparent sm:opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end justify-center p-6">
