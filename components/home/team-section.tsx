@@ -72,7 +72,7 @@ export default function TeamSection() {
   const renderTeamCard = (member: (typeof team)[0], index: number) => (
     <Card className="overflow-hidden bg-card border-border/50 h-full hover:shadow-lg transition-all duration-300">
       <div className="relative overflow-hidden group">
-        <Link href="/about#creative-team" className="block">
+        <Link href="/about#team" className="block">
           <Image
             src={member.image || "/placeholder.svg"}
             alt={member.name}
@@ -123,7 +123,7 @@ export default function TeamSection() {
           </div>
         </div>
       </div>
-      <Link href="/about#creative-team" className="block">
+      <Link href="/about#team" className="block">
         <CardContent className="text-center pt-6">
           <h3 className="text-xl font-bold">{member.name}</h3>
           <p className="text-muted-foreground">{member.position}</p>
@@ -207,7 +207,7 @@ export default function TeamSection() {
 
         <div className="mt-12 text-center">
           <Link
-            href="/about#creative-team"
+            href="/about#team"
             className="text-primary hover:text-secondary text-lg font-medium"
           >
             Meet the entire team →
