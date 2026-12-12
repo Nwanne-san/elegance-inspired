@@ -79,7 +79,6 @@ export default function TeamSection() {
             width={400}
             height={500}
             className="w-full h-auto object-cover object-center transition-transform duration-500 group-hover:scale-110"
-            priority={index === 0}
           />
         </Link>
         <div className="absolute inset-0 sm:bg-gradient-to-t from-black/90 to-transparent sm:opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end justify-center p-6">

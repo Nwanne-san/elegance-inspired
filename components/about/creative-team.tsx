@@ -96,14 +96,13 @@ export default function CreativeTeam() {
       className="overflow-hidden bg-card border-border/50 h-full hover:shadow-lg transition-all duration-300 cursor-pointer group"
       onClick={() => openMember(member)}
     >
-      <div className="relative overflow-hidden h-72">
+      <div className="relative overflow-hidden">
         <Image
           src={member.image || "/placeholder.svg"}
           alt={member.name}
           width={400}
           height={500}
-          className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
-          priority={index === 0}
+          className="w-full h-auto object-cover object-top transition-transform duration-500 group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end justify-center p-6">
           <div className="flex space-x-3" onClick={(e) => e.stopPropagation()}>
@@ -184,7 +183,7 @@ export default function CreativeTeam() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="hidden md:grid grid-cols-2 lg:grid-cols-3 gap-8"
+          className="hidden md:grid grid-cols-2 lg:grid-cols-4 gap-6"
         >
           {team.map((member, index) => (
             <motion.div
