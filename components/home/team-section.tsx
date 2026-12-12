@@ -71,7 +71,7 @@ export default function TeamSection() {
 
   const renderTeamCard = (member: (typeof team)[0], index: number) => (
     <Card className="overflow-hidden bg-card border-border/50 h-full hover:shadow-lg transition-all duration-300">
-      <div className="relative overflow-hidden group h-72">
+      <div className="relative overflow-hidden group h-96">
         <Link href="/about#creative-team" className="block absolute inset-0">
           <Image
             src={member.image || "/placeholder.svg"}
